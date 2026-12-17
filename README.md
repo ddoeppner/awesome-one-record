@@ -96,6 +96,7 @@
 ### Cloud Services
 *Software products that provide ONE Record services and are operated and maintained by 3rd parties in the cloud.*
 
+* [CargoHook](https://cargohook.dev/) - Hosted API and webhook bridge converting IATA Cargo-IMP (FWB/FHL/FSU/FFR), Cargo-XML, and ONE Record JSON-LD.
 * [Nexshore](https://nexshore.com/) SaaS solution for Air Cargo Tracking based on ONE Record
 
 
